@@ -1,4 +1,4 @@
 Linha de comandos (Ficha 1)
-pwd - mostra a pasta.
+pwd - mostra o caminho completo da pasta atual.
 mkdir -p ic_bash/tp1/relatorio - cria a pasta e as pastas intermédias com um só comando.
 cp -r tp1 tp1_backup - copia a pasta tp1 com todo o conteúdo para tp1_backup.
