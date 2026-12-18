@@ -1,0 +1,4 @@
+Máquinas virtuais (Ficha 2)
+sudo apt update - atualiza a lista de pacotes disponíveis.
+lsblk - mostra os discos e as partições com os pontos de montagem.
+df -h - mostra o espaço livre em cada sistema de ficheiros.
