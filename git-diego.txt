@@ -1,0 +1,4 @@
+Comandos de Git - secção de Diego Casanova
+git init - A pasta passa a ser um repositório: o Git cria lá dentro uma pasta escondida .git, onde guarda o histórico
+git add - Escolhes os ficheiros alterados que vão entrar no próximo commit. Ainda não fica nada gravado no histórico
+git commit - O que preparaste com o add fica gravado no histórico, com autor, data e mensagem
