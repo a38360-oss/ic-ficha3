@@ -1,0 +1,5 @@
+Comandos de Git - secção de Pedro Fernandes
+git branch -mostra os ramos que existem e em qual deles estou 
+git switch -muda de um ramo para outro, e com -c cria um ramo novo
+git merge -junta ao ramo onde estou os commits feitos noutro ramo
+
