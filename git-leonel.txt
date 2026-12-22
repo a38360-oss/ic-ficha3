@@ -1,0 +1,7 @@
+Comandos de Git - secção de Leonel Gonçalves
+git status -mostra que ficheiros foram alterados e quais já estão prontos para o commit
+git diff -mostra as linhas que mudaram nos ficheiros, antes de fazer git add
+git log -mostra a lista dos commits já feitos, com autor, data e mensagem
+
+
+
