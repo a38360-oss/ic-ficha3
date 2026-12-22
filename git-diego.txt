@@ -2,3 +2,4 @@ Comandos de Git - secção de Diego Casanova
 git init - cria um repositório novo na pasta onde estou
 git add - escolhe os ficheiros que vão entrar no próximo commit
 git commit - grava essas alterações no histórico com uma mensagem
+git clone - copia para o meu computador um repositório que está no GitHub
